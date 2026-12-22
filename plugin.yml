@@ -1,0 +1,8 @@
+id: drachir.drachbot-overlay
+name: Drachbot Overlay
+version: 1.0.0
+author: Drachir
+description: Shows each player's recent ranked games from Drachbot on loading screens and profiles.
+proleak: ">=0.8.0"
+entry: main.py
+icon: icon.png
